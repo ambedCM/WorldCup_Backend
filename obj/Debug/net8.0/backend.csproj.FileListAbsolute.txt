@@ -112,3 +112,4 @@ D:\DevOps\WorldCup\WorldCup_Backend\obj\Debug\net8.0\refint\backend.dll
 D:\DevOps\WorldCup\WorldCup_Backend\obj\Debug\net8.0\backend.pdb
 D:\DevOps\WorldCup\WorldCup_Backend\obj\Debug\net8.0\backend.genruntimeconfig.cache
 D:\DevOps\WorldCup\WorldCup_Backend\obj\Debug\net8.0\ref\backend.dll
+D:\DevOps\WorldCup\WorldCup_Backend\obj\Debug\net8.0\backend.sourcelink.json
